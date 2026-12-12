@@ -180,7 +180,7 @@ yönetilmiyorsa ya da yapılandırılmamışsa hemen ağın parçası olur.
 - **Savunma:** Kullanılmayan portları kapatmak, port security, 802.1X
 
 ## İlgili lablar
-- Lab 1: Switch ve MAC tablosu (yakında)
+- [Lab 1: Switch ve MAC tablosu](lab-01-switch-mac-tablosu.md)
 - [Lab 2: Hub ve switch karşılaştırması](lab-02-hub-ve-switch.md)
 
 ## İkinci turda çalışılacaklar
