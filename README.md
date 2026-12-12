@@ -11,9 +11,10 @@ sonra burada kendi cümlelerimle özetliyorum.
 ## 1. Ağ Temelleri
 
 ### 1.1 Ağın temeli
-- [x] Network nedir, nasıl çalışır
-- [x] Bir bilgisayar diğeriyle nasıl haberleşir
-- [x] LAN, WAN, MAN farkları ve topolojiler
+- [] Network nedir, nasıl çalışır
+- [] Bir bilgisayar diğeriyle nasıl haberleşir
+- [] LAN, WAN, MAN farkları ve topolojiler
+- Ağ cihazları konusu bitince tekrar edilecek ve özetleri çıkartılacak
 
 ### 1.2 Ağ cihazları
 - [x] Hub
