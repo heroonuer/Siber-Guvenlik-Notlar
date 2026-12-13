@@ -29,7 +29,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 - [x] [Lab 1: Switch ve MAC tablosu (Packet Tracer)](01-ag-temelleri/lab-01-switch-mac-tablosu.md)
 - [x] [Lab 2: Hub ve switch karşılaştırması (Packet Tracer)](01-ag-temelleri/lab-02-hub-ve-switch.md)
 - [x] [Router, routing table, default gateway](01-ag-temelleri/04-router.md)
-- [ ] Lab 2: İki ağı router ile bağlamak (Packet Tracer)
+- [x] [Lab 4: İki ağı router ile bağlamak (Packet Tracer)](01-ag-temelleri/lab-04-router.md)
 - [ ] Modem ve access point
 - [ ] Firewall: paket filtreleme, stateful, NGFW
 - [ ] Sunucu ve istemci-sunucu modeli
