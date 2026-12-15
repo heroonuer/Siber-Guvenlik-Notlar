@@ -32,7 +32,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 - [x] [Lab 4: İki ağı router ile bağlamak (Packet Tracer)](01-ag-temelleri/lab-04-router.md)
 - [x] [Modem ve access point](01-ag-temelleri/05-modem-ve-access-point.md)
 - [x] [Firewall: paket filtreleme, stateful, NGFW](01-ag-temelleri/06-firewall.md)
-- [ ] Sunucu ve istemci-sunucu modeli
+- [x] [Sunucu ve istemci-sunucu modeli](01-ag-temelleri/07-sunucu.md)
 - [ ] Ev ağımın şeması
 
 ### 1.3 Modeller ve katmanlar
