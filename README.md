@@ -80,12 +80,12 @@ sonra burada kendi cümlelerimle özetliyorum.
 ---
 
 ## 2. Bilgisayar ve İşletim Sistemi Temelleri
-- [ ] İkilik ve onaltılık sayı sistemleri, bit ve byte
+- [ ] İkilik/onaltılık sayı sistemleri, bit, byte
 - [ ] CPU, register, bellek hiyerarşisi
-- [ ] Process ve thread
-- [ ] Bellek yönetimi: stack, heap, sanal bellek
-- [ ] Dosya sistemi, kullanıcılar ve izinler
+- [ ] Process, thread, bellek yönetimi (stack, heap)
+- [ ] Dosya sistemi, kullanıcılar, izinler
 - [ ] Kernel ve user space
+- [ ] Windows nasıl çalışır (registry, servisler, NTFS, kullanıcı yönetimi)
 - [ ] Bir programın derlenip çalışması
 
 ## 3. Linux ve Komut Satırı
