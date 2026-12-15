@@ -31,7 +31,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 - [x] [Router, routing table, default gateway](01-ag-temelleri/04-router.md)
 - [x] [Lab 4: İki ağı router ile bağlamak (Packet Tracer)](01-ag-temelleri/lab-04-router.md)
 - [x] [Modem ve access point](01-ag-temelleri/05-modem-ve-access-point.md)
-- [ ] Firewall: paket filtreleme, stateful, NGFW
+- [x] [Firewall: paket filtreleme, stateful, NGFW](01-ag-temelleri/06-firewall.md)
 - [ ] Sunucu ve istemci-sunucu modeli
 - [ ] Ev ağımın şeması
 
