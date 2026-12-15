@@ -129,6 +129,13 @@ sonra burada kendi cümlelerimle özetliyorum.
 - [ ] 802.1X
 - [ ] Saldırıları tanımak: MAC flooding, ARP spoofing, MITM
 - [ ] Kablosuz ağ güvenliği: WEP, WPA2, WPA3, evil twin
+   ### Mail Güvenliği
+- [ ] E-posta nasıl çalışır (SMTP, IMAP, POP3) — bkz. 1.7
+- [ ] Phishing ve türleri (spear phishing, whaling, BEC)
+- [ ] SPF, DKIM, DMARC
+- [ ] E-posta başlıklarını (header) okuma
+- [ ] Zararlı ekler ve bağlantılar
+- [ ] E-posta spoofing ve savunması
 
 ## 8. Active Directory
 - [ ] Domain, kullanıcı ve grup yapısı
