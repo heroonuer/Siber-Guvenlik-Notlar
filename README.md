@@ -58,7 +58,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 - [ ] VLAN'lar arası yönlendirme
 - [ ] STP (Spanning Tree Protocol)
 - [ ] Layer 3 switch
-
+- [ ] Hiyerarşik ağ tasarımı (core, distribution, access katmanları)
 ### 1.6 Taşıma katmanı
 - [ ] Port nedir, neden bu kadar çok port var
 - [ ] Bilinmesi gereken portlar (21, 22, 23, 25, 53, 80, 443, 445, 3389...)
