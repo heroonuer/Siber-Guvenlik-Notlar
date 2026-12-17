@@ -12,7 +12,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 
 ### 1.1 Ağın temeli
 - [x] [Network nedir, nasıl çalışır](01-ag-temelleri/01-network-nedir.md)
-- [ ] Bir bilgisayar diğeriyle nasıl haberleşir
+- [x] [Bir bilgisayar diğeriyle nasıl haberleşir](01-ag-temelleri/01b-haberlesme.md)
 - [x] LAN, WAN, MAN farkları ve topolojiler
 - [ ] Ağ cihazları konusu bitince tekrar edilecek ve özetleri çıkartılacak
 
