@@ -36,11 +36,11 @@ sonra burada kendi cümlelerimle özetliyorum.
 - [x] [Ev ağımın şeması](01-ag-temelleri/08-ev-agi-semasi.md)
 
 ### 1.3 Modeller ve katmanlar
-- [ ] OSI modelinin 7 katmanı ve encapsulation
+- [x] OSI modelinin 7 katmanı ve encapsulation
 - [ ] Layer 1 ve Layer 2
 - [ ] MAC adresi ve Ethernet çerçevesi
 - [x] ARP (temel düzeyde, Lab 1'de görüldü)
-- [ ] TCP/IP modeli ve OSI ile farkı
+- [x] TCP/IP modeli ve OSI ile farkı
 - [ ] Layer 4 ve Layer 7
 
 ### 1.4 IP adresleme
