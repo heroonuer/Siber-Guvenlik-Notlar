@@ -14,7 +14,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 - [x] [Network nedir, nasıl çalışır](01-ag-temelleri/01-network-nedir.md)
 - [x] [Bir bilgisayar diğeriyle nasıl haberleşir](01-ag-temelleri/01b-haberlesme.md)
 - [x] LAN, WAN, MAN farkları ve topolojiler
-- [ ] Ağ cihazları konusu bitince tekrar edilecek ve özetleri çıkartılacak
+- [x] Ağ cihazları konusu bitince tekrar edilecek ve özetleri çıkartılacak
 
 ### 1.2 Ağ cihazları
 - [x] Hub
@@ -33,7 +33,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 - [x] [Modem ve access point](01-ag-temelleri/05-modem-ve-access-point.md)
 - [x] [Firewall: paket filtreleme, stateful, NGFW](01-ag-temelleri/06-firewall.md)
 - [x] [Sunucu ve istemci-sunucu modeli](01-ag-temelleri/07-sunucu.md)
-- [ ] Ev ağımın şeması
+- [x] [Ev ağımın şeması](01-ag-temelleri/08-ev-agi-semasi.md)
 
 ### 1.3 Modeller ve katmanlar
 - [ ] OSI modelinin 7 katmanı ve encapsulation
